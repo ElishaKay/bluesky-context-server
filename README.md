@@ -8,6 +8,10 @@ A Model Context Protocol (MCP) server that enables MCP clients like Claude Deskt
 - **Runtime**: Either [Bun](https://bun.sh/) or [Node.js](https://nodejs.org/) v22.6.0+
 - A Bluesky account
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/keturiosakys-bluesky-context-server).
+
 ## Setup
 
 ### 1. Get Your Bluesky Credentials
